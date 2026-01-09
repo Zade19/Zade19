@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Zaid
 
-<!--
-**Zade19/Zade19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduate from **Princess Sumaya University for Technology (PSUT)**  
+💻 Backend Developer | .NET | SQL Server  
+🌍 Based in Jordan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I Know
+- C#
+- Java
+- C++
+- .NET 8 / ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- JWT Authentication
+- REST APIs
+- Git & GitHub
+
+
+---
+
+## 🛒 Projects
+### 🔹 Ecommerce Backend (Dot Net 8)
+- .NET 8 Web API
+- SQL Server
+- JWT Authentication
+- Secure password hashing
+- Clean architecture
+
+
+
+---
+
+## 📚 Learning & Practice
+This profile documents:
+- What I learned
+- Backend concepts
+- Real-world API design
+- Security best practices
+
+---
+
+## 📫 Contact
+Email: zaidabudagga@gmail.com
