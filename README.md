@@ -43,3 +43,6 @@ This profile documents:
 
 ## 📫 Contact
 Email: zaidabudagga@gmail.com
+
+![Profile Views](https://komarev.com/ghpvc/?username=Zaid19&color=blue)
+
